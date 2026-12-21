@@ -1,0 +1,25 @@
+{
+  "name": "motor-precios-importacion",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./pricing": "./pricing/index.ts",
+    "./codes": "./codes/index.ts",
+    "./validation": "./validation/index.ts",
+    "./types": "./types.ts"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "zod": "^4.6.5"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vitest": "^5.0.2"
+  },
+  "description": "Motor de precios para tienda de moda con importación: coste aterrizado, flete volumétrico, escalera de precios y descuento por look."
+}
